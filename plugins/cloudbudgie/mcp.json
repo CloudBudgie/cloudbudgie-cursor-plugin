@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cloudbudgie": {
+      "url": "https://mcp.cloudbudgie.com/mcp",
+      "auth": {
+        "CLIENT_ID": "1msk4gf5a3gcnuqk58tmuv2jc",
+        "scopes": ["https://mcp.cloudbudgie.com/mcp/read", "https://mcp.cloudbudgie.com/mcp/write"]
+      }
+    }
+  }
+}

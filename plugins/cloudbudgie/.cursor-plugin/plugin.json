@@ -1,0 +1,23 @@
+{
+  "name": "cloudbudgie",
+  "displayName": "CloudBudgie",
+  "version": "1.0.0",
+  "description": "Ask about your AWS, GCP and Azure cost savings: CloudBudgie findings, estimated savings, recommended configuration changes, Off-Hours schedules and automation status. Optional actions, off by default, let you ignore findings, report fixes and request infrastructure-as-code pull requests.",
+  "author": {
+    "name": "CloudBudgie",
+    "email": "support@cloudbudgie.com"
+  },
+  "homepage": "https://www.cloudbudgie.com/docs/mcp",
+  "repository": "https://github.com/CloudBudgie/cloudbudgie-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "cloudbudgie",
+    "cloud cost",
+    "finops",
+    "aws",
+    "gcp",
+    "azure",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}

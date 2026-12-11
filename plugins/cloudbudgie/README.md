@@ -40,7 +40,7 @@ Savings are estimates, not measured billing savings.
 1. Install the plugin and open Cursor's MCP settings.
 2. Select **Connect** on CloudBudgie and sign in with your CloudBudgie account.
 3. On the first tool call, approve the connection in the CloudBudgie dashboard using the link the tool returns. A tenant admin must have turned on AI tools under Settings.
-4. Optional: to use actions, an admin turns on AI tool actions (and pull requests) under Settings, AI tools, and you select Allow actions for the connection under AI tool connections.
+4. Optional: to use actions, an admin turns on AI tool actions (and pull requests) under Settings, AI tools, and you select Allow actions for the connection under Settings, My AI connections, in the CloudBudgie dashboard.
 
 You need a CloudBudgie account with at least one connected cloud account.
 
